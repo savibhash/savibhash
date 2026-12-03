@@ -42,7 +42,7 @@ I enjoy exploring how technology works, writing code, and turning ideas into pra
 |---|---|
 | [SAKUM](https://github.com/savibhash/sakum1) | A travel journal and trip-planning web application. |
 | [Computopia](https://github.com/savibhash/computopia) | An interactive computer science learning and exploration platform. |
-| [SAKU-CLUB](https://github.com/savibhash/SAKU-CLUB) | An experimental web platform with authentication and member features. |
+| [TANTAL-CLUB](https://github.com/savibhash/SAKU-CLUB) | An experimental web platform with authentication and member features.(a secret club) |
 
 ---
 
